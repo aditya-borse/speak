@@ -1,0 +1,8 @@
+.DS_Store
+.build/
+.swiftpm/
+dist/
+vendor/tinyasr/target/
+*.xcodeproj
+*.xcworkspace
+DerivedData/
